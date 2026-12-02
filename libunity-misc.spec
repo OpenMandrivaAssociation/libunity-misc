@@ -4,7 +4,7 @@
 
 Name:           libunity-misc
 Version:        4.0.4
-Release:        3
+Release:        4
 License:        GPLv2,LGPLv2.1
 Summary:        Miscellaneous differently licensed stuff for Unity
 Url:            https://launchpad.net/libunity-misc
